@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Currículo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="libs/html2pdf.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="intro">
+        <h1>Gerador de Currículo Profissional</h1>
+        <p>Preencha os dados no formulário abaixo e gere automaticamente um currículo moderno e exportável em PDF.</p>
+        <p>Ideal para se candidatar a vagas com mais agilidade, sem precisar usar ferramentas complicadas.</p>
+        <button id="toggleTheme">🌙 Modo Escuro / ☀️ Modo Claro</button>
+    </header>
+
+    <div class="container">
+
+        <section class="form-section">
+            <h2>Preencha seus dados</h2>
+            <form id="curriculoForm">
+                <input type="text" name="nome" placeholder="Seu nome Completo" required>
+                <input type="text" name="cargo" placeholder="Cargo desejado" required>
+                <input type="text" name="linkedin" placeholder="LinkedIn" required>
+                <input type="text" name="github" placeholder="GitHub" required>
+                <textarea name="experiencia" placeholder="Experiências profissionais" required></textarea>
+                <textarea name="formacao" placeholder="Formação acadêmica" required></textarea>
+                <textarea name="habilidades" placeholder="Habilidades técnicas e comportamentais" required></textarea>
+                <button type="submit">Gerar Currículo </button>
+            </form>
+        </section>
+
+        <section class="preview-section" id="preview" style="display: none;">
+            <div id="curriculoGerado">
+                <!-- Conteúdo gerado aparecerá aqui -->
+            </div>
+            <button id="downloadPDF">Exportar para PDF</button>
+        </section>
+    </div>
+    <footer class="site-footer">
+        <p>Desenvolvido por Everton Adriano • Projeto open-source</p>
+        <p><a href="https://github.com/everton0192" target="_blank">Ver no GitHub</a></p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
